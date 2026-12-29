@@ -1,74 +1,123 @@
-<!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#20212a">
+    <meta name="description" content="Kiran M.S. — Computer Science and Engineering student & aspiring software developer interested in full-stack development, backend engineering, and AI-powered applications.">
+    <link rel="icon" href="assets/img/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Kiran M.S. — Computer Science Student &amp; Software Developer</title>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="nav__logo" href="#home">Kiran <span>M.S.</span></a>
+        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-menu"><i class="ri-menu-3-line"></i></button>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li><a class="nav__link active-link" href="#home">Home</a></li>
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="#services">Involvement</a></li>
+            <li><a class="nav__link" href="#projects">Projects</a></li>
+            <li><a class="nav__link" href="resume.html">Resume</a></li>
+            <li><a class="nav__link" href="biodata.html">Bio-data</a></li>
+            <li><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
+          <button class="nav__close" id="nav-close" type="button" aria-label="Close navigation"><i class="ri-close-line"></i></button>
+        </div>
+      </nav>
+    </header>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <main>
+      <section class="home section" id="home">
+        <div class="home__container container grid">
+          <div class="home__content">
+            <div class="home__data">
+              <p class="home__subtitle">Hello, <span>I'm</span></p>
+              <h1 class="home__title">Kiran M.S.</h1>
+              <h2 class="home__education">Computer Science Student &amp; Aspiring Software Developer</h2>
+              <p class="home__description">I enjoy building applications, understanding how systems work behind the scenes, and transforming ideas into functional software.</p>
+              <div class="home__actions">
+                <a class="button" href="#contact">Let's talk <i class="ri-arrow-right-line"></i></a>
+                <a class="button button--ghost" href="resume.html">View Resume <i class="ri-file-text-line"></i></a>
+                <a class="button button--ghost" href="biodata.html">Bio-data <i class="ri-user-3-line"></i></a>
+              </div>
+            </div>
+            <div class="home__social" aria-label="Social links">
+              <a class="home__social-link" href="https://github.com/Kiran-MS-web" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="ri-github-line"></i></a>
+              <a class="home__social-link" href="https://www.linkedin.com/in/kiranms880/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+            </div>
+          </div>
+          <div class="home__image-wrap"><div class="home__shape"></div><img class="home__img" src="assets/img/perfil.png" alt="Portrait of Kiran M.S."></div>
+        </div>
+      </section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+      <section class="about section" id="about">
+        <div class="about__container container grid">
+          <div class="about__image-wrap"><div class="about__shape"></div><img class="about__img" src="assets/img/perfil.png" alt="Kiran M.S., Computer Science student and aspiring software developer" loading="lazy"></div>
+          <div class="about__data">
+            <p class="section__subtitle">My <span>Intro</span></p><h2 class="section__title">About Me</h2>
+            <p class="about__description">I'm Kiran M.S., a Computer Science and Engineering student with a strong interest in software development, problem-solving, and emerging technologies. I enjoy exploring both frontend and backend development—from designing interactive user interfaces to developing server-side logic, APIs, and database-driven applications.</p>
+            <p class="about__description">I have worked on academic projects, collaborative development, and practical implementations involving web technologies, computer graphics, cybersecurity, and artificial intelligence. Currently pursuing my Bachelor of Engineering at Government Engineering College, Hassan (VTU, expected 2028), I'm focused on full-stack development, backend engineering, and AI-powered applications.</p>
+            <a class="button" href="#contact">Contact me <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </section>
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
+      <section class="skills section" id="skills">
+        <div class="skills__container container grid">
+          <div class="skills__data"><p class="section__subtitle">Technical <span>Skills</span></p><h2 class="section__title">My Skills</h2><p class="skills__description">Technologies and tools I've worked with across full-stack development, databases, and AI-powered applications.</p><a class="button" href="#projects">See projects <i class="ri-arrow-right-line"></i></a></div>
+          <div class="skills__content">
+            <div class="skills__group"><h3 class="skills__heading">Programming Languages</h3><ul class="skills__list"><li><span>01.</span> Java</li><li><span>02.</span> C</li><li><span>03.</span> C++</li><li><span>04.</span> JavaScript</li></ul></div>
+            <div class="skills__group"><h3 class="skills__heading">Frontend Development</h3><ul class="skills__list"><li><span>01.</span> HTML5 &amp; CSS3</li><li><span>02.</span> JavaScript</li><li><span>03.</span> React.js</li><li><span>04.</span> Tailwind CSS &amp; EJS</li></ul></div>
+            <div class="skills__group"><h3 class="skills__heading">Backend Development</h3><ul class="skills__list"><li><span>01.</span> Node.js</li><li><span>02.</span> Express.js</li><li><span>03.</span> REST APIs</li><li><span>04.</span> Mongoose</li></ul></div>
+            <div class="skills__group"><h3 class="skills__heading">Databases</h3><ul class="skills__list"><li><span>01.</span> MongoDB</li><li><span>02.</span> PostgreSQL (Learning)</li><li><span>03.</span> MariaDB</li></ul></div>
+            <div class="skills__group"><h3 class="skills__heading">AI &amp; Emerging Tech</h3><ul class="skills__list"><li><span>01.</span> LLM APIs (Exploring)</li><li><span>02.</span> RAG (Learning)</li><li><span>03.</span> AI App Development</li><li><span>04.</span> ML Fundamentals</li></ul></div>
+            <div class="skills__group"><h3 class="skills__heading">Tools &amp; Platforms</h3><ul class="skills__list"><li><span>01.</span> Git &amp; GitHub</li><li><span>02.</span> VS Code &amp; IntelliJ IDEA</li><li><span>03.</span> Postman</li><li><span>04.</span> AWS (Learning) &amp; Oracle Cloud</li></ul></div>
+          </div>
+        </div>
+      </section>
 
-      <title>Responsive portfolio website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
+      <section class="services section" id="services">
+        <p class="section__subtitle">My <span>Journey</span></p><h2 class="section__title">Experience &amp; Involvement</h2>
+        <div class="services__container container grid">
+          <article class="service-card"><i class="ri-code-s-slash-line service-card__icon"></i><h3 class="service-card__title">Academic &amp; Collaborative Development</h3><p class="service-card__description">Building academic and team-based software projects across web technologies, computer graphics, cybersecurity, and AI.</p><span class="service-card__number">01</span></article>
+          <article class="service-card"><i class="ri-trophy-line service-card__icon"></i><h3 class="service-card__title">Hackathons &amp; Presentations</h3><p class="service-card__description">Participating in hackathons, delivering technical presentations, and rapidly prototyping practical software solutions.</p><span class="service-card__number">02</span></article>
+          <article class="service-card"><i class="ri-award-line service-card__icon"></i><h3 class="service-card__title">Research &amp; Certifications</h3><p class="service-card__description">Research and literature survey activities. Certified: Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (Oracle · 2025).</p><span class="service-card__number">03</span></article>
+        </div>
+      </section>
 
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home section" id="home">
-            
-         </section>
+      <section class="projects section" id="projects">
+        <p class="section__subtitle">My <span>Work</span></p><h2 class="section__title">Featured Projects</h2>
+        <div class="projects__container container grid">
+          <article class="project-card"><img src="assets/img/project-img-1.jpg" alt="Nexus Support emergency assistance platform preview" loading="lazy"><div class="project-card__overlay"><span>Mini Project · Android · Mesh · SOS Routing · Offline AI</span><h3>01. Nexus Support</h3><a href="#contact" aria-label="Ask about Nexus Support"><i class="ri-arrow-right-up-line"></i></a></div></article>
+          <article class="project-card"><img src="assets/img/project-img-2.jpg" alt="AI-Recover digital evidence recovery dashboard preview" loading="lazy"><div class="project-card__overlay"><span>Hackathon Project · React · Express · FastAPI · PostgreSQL</span><h3>02. AI-Recover</h3><a href="#contact" aria-label="Ask about AI-Recover"><i class="ri-arrow-right-up-line"></i></a></div></article>
+          <article class="project-card"><img src="assets/img/project-img-3.jpg" alt="DocDesk collaborative document web application preview" loading="lazy"><div class="project-card__overlay"><span>Collaborative Project · React · Backend APIs · Web Dev</span><h3>03. DocDesk</h3><a href="#contact" aria-label="Ask about DocDesk"><i class="ri-arrow-right-up-line"></i></a></div></article>
+        </div>
+      </section>
 
-         <!--==================== ABOUT ====================-->
-         <section class="about section" id="about">
-            
-         </section>
+      <section class="contact section" id="contact">
+        <p class="section__subtitle">Get in <span>Touch</span></p><h2 class="section__title">Contact Me</h2>
+        <div class="contact__container container grid">
+          <div class="contact__content"><h3 class="contact__title">Let's work together</h3><p class="contact__description">Have a project, collaboration, or opportunity in mind? Send a note and let's connect.</p><a class="contact__email" href="mailto:kiranms880@gmail.com"><i class="ri-mail-line"></i> kiranms880@gmail.com</a></div>
+          <form class="contact__form" id="contact-form">
+            <label class="contact__field"><span>Name</span><input type="text" name="name" placeholder="Your name" required autocomplete="name"></label>
+            <label class="contact__field"><span>Email</span><input type="email" name="email" placeholder="you@example.com" required autocomplete="email"></label>
+            <label class="contact__field contact__field--message"><span>Project details</span><textarea name="message" placeholder="Tell me a little about your project" required rows="5"></textarea></label>
+            <button class="button" type="submit">Send message <i class="ri-send-plane-line"></i></button>
+            <p class="contact__status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
 
-         <!--==================== SKILLS ====================-->
-         <section class="skills section">
-            
-         </section>
-
-         <!--==================== SERVICES ====================-->
-         <section class="services section" id="services">
-            
-         </section>
-
-         <!--==================== PROJECTS ====================-->
-         <section class="projects section" id="projects">
-            
-         </section>
-
-         <!--==================== CONTACT ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         
-      </footer>
-
-      <!--========== SCROLL UP ==========-->
-      
-
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src=""></script>
-
-      <!--=============== EMAIL JS ===============-->
-      
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+    <footer class="footer"><div class="footer__container container"><a class="footer__logo" href="#home">Kiran <span>M.S.</span></a><p class="footer__education">Computer Science Student &amp; Aspiring Software Developer</p><div class="footer__social"><a href="https://github.com/Kiran-MS-web" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="ri-github-line"></i></a><a href="https://www.linkedin.com/in/kiranms880/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a><a href="mailto:kiranms880@gmail.com" aria-label="Email"><i class="ri-mail-line"></i></a></div><p class="footer__copy">© <span id="copyright-year"></span> Kiran M.S. All rights reserved.</p></div></footer>
+    <a class="scrollup" id="scroll-up" href="#home" aria-label="Scroll to top"><i class="ri-arrow-up-line"></i></a>
+    <script src="assets/js/main.js" defer></script>
+  </body>
 </html>

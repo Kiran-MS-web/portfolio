@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#20212a">
+    <meta name="description" content="Resume of Kiran M.S. — Education, Experience & Involvement, Technical Skills, Featured Projects, and Certifications.">
+    <link rel="icon" href="assets/img/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Resume — Kiran M.S.</title>
+  </head>
+  <body>
+    <header class="header" id="header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="nav__logo" href="index.html">Kiran <span>M.S.</span></a>
+        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-menu"><i class="ri-menu-3-line"></i></button>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html#home">Home</a></li>
+            <li><a class="nav__link" href="index.html#about">About</a></li>
+            <li><a class="nav__link" href="index.html#projects">Projects</a></li>
+            <li><a class="nav__link active-link" href="resume.html">Resume</a></li>
+            <li><a class="nav__link" href="biodata.html">Bio-data</a></li>
+            <li><a class="nav__link" href="index.html#contact">Contact</a></li>
+          </ul>
+          <button class="nav__close" id="nav-close" type="button" aria-label="Close navigation"><i class="ri-close-line"></i></button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="doc-page">
+      <section class="section">
+        <div class="container">
+          <p class="section__subtitle">Curriculum <span>Vitae</span></p>
+          <h1 class="section__title">My Resume</h1>
+
+          <article class="doc-card doc-hero">
+            <div class="doc-hero__info">
+              <h2 class="doc-hero__name">Kiran M.S.</h2>
+              <p class="doc-hero__role">Computer Science Student &amp; Aspiring Software Developer</p>
+              <ul class="doc-meta">
+                <li><i class="ri-mail-line"></i> <a href="mailto:kiranms880@gmail.com">kiranms880@gmail.com</a></li>
+                <li><i class="ri-map-pin-line"></i> Hassan, Karnataka, India</li>
+                <li><i class="ri-github-line"></i> <a href="https://github.com/Kiran-MS-web" target="_blank" rel="noreferrer">github.com/Kiran-MS-web</a></li>
+                <li><i class="ri-linkedin-line"></i> <a href="https://www.linkedin.com/in/kiranms880/" target="_blank" rel="noreferrer">linkedin.com/in/kiranms880</a></li>
+              </ul>
+            </div>
+            <div class="doc-hero__actions no-print">
+              <button class="button" id="print-doc" type="button"><i class="ri-printer-line"></i> Print / Save PDF</button>
+              <button class="button button--ghost" id="toggle-all-sections" type="button" data-expanded="true"><i class="ri-collapse-vertical-line"></i> Collapse All</button>
+            </div>
+          </article>
+
+          <!-- jQuery Filter Tabs -->
+          <div class="doc-tabs no-print" role="tablist" aria-label="Filter resume sections">
+            <button class="doc-tab is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="doc-tab" type="button" data-filter="education" role="tab" aria-selected="false">Education</button>
+            <button class="doc-tab" type="button" data-filter="experience" role="tab" aria-selected="false">Experience</button>
+            <button class="doc-tab" type="button" data-filter="skills" role="tab" aria-selected="false">Skills</button>
+            <button class="doc-tab" type="button" data-filter="projects" role="tab" aria-selected="false">Projects &amp; Certs</button>
+          </div>
+
+          <div class="doc-grid">
+            <!-- Career Objective -->
+            <section class="doc-card doc-section" data-category="all">
+              <header class="doc-section__header">
+                <h3><i class="ri-focus-2-line"></i> Career Objective</h3>
+                <button class="doc-toggle no-print" type="button" aria-expanded="true" aria-label="Toggle Career Objective"><i class="ri-arrow-up-s-line"></i></button>
+              </header>
+              <div class="doc-section__body">
+                <p>Computer Science and Engineering student with a strong interest in full-stack development, backend engineering, and AI-powered applications. I enjoy building applications, understanding how systems work behind the scenes, and transforming ideas into reliable, functional software.</p>
+              </div>
+            </section>
+
+            <!-- Education -->
+            <section class="doc-card doc-section" data-category="education">
+              <header class="doc-section__header">
+                <h3><i class="ri-graduation-cap-line"></i> Education</h3>
+                <button class="doc-toggle no-print" type="button" aria-expanded="true" aria-label="Toggle Education"><i class="ri-arrow-up-s-line"></i></button>
+              </header>
+              <div class="doc-section__body">
+                <div class="table-wrap">
+                  <table class="doc-table">
+                    <thead>
+                      <tr>
+                        <th>Degree / Qualification</th>
+                        <th>Institution</th>
+                        <th>Expected Graduation</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Bachelor of Engineering in Computer Science and Engineering</td>
+                        <td>Government Engineering College, Hassan (Visvesvaraya Technological University — VTU)</td>
+                        <td>2028</td>
+                        <td>Current</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <!-- Experience & Involvement -->
+            <section class="doc-card doc-section" data-category="experience">
+              <header class="doc-section__header">
+                <h3><i class="ri-briefcase-line"></i> Experience &amp; Involvement</h3>
+                <button class="doc-toggle no-print" type="button" aria-expanded="true" aria-label="Toggle Experience and Involvement"><i class="ri-arrow-up-s-line"></i></button>
+              </header>
+              <div class="doc-section__body">
+                <ul class="doc-list">
+                  <li><strong>Academic Project Development:</strong> Designing and building practical software implementations across web technologies, computer graphics, cybersecurity, and artificial intelligence.</li>
+                  <li><strong>Collaborative &amp; Team-Based Software Development:</strong> Working with peers using Git and GitHub to build full-stack web applications and backend APIs.</li>
+                  <li><strong>Hackathon Participation:</strong> Developing rapid prototypes such as AI-Recover under hackathon constraints.</li>
+                  <li><strong>Technical Presentations:</strong> Presenting technical concepts, architectures, and project demos.</li>
+                  <li><strong>Research &amp; Literature Survey Activities:</strong> Exploring emerging technologies including LLM APIs, RAG, and machine learning fundamentals.</li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- Technical Skills -->
+            <section class="doc-card doc-section" data-category="skills">
+              <header class="doc-section__header">
+                <h3><i class="ri-code-box-line"></i> Technical Skills</h3>
+                <button class="doc-toggle no-print" type="button" aria-expanded="true" aria-label="Toggle Technical Skills"><i class="ri-arrow-up-s-line"></i></button>
+              </header>
+              <div class="doc-section__body">
+                <dl class="doc-dl">
+                  <div class="doc-dl__row">
+                    <dt>Programming Languages</dt>
+                    <dd>Java, C, C++, JavaScript</dd>
+                  </div>
+                  <div class="doc-dl__row">
+                    <dt>Frontend Development</dt>
+                    <dd>HTML5, CSS3, JavaScript, React.js, Tailwind CSS, EJS</dd>
+                  </div>
+                  <div class="doc-dl__row">
+                    <dt>Backend Development</dt>
+                    <dd>Node.js, Express.js, REST APIs, Mongoose</dd>
+                  </div>
+                  <div class="doc-dl__row">
+                    <dt>Databases</dt>
+                    <dd>MongoDB, PostgreSQL (Learning), MariaDB</dd>
+                  </div>
+                  <div class="doc-dl__row">
+                    <dt>AI &amp; Emerging Tech</dt>
+                    <dd>LLM APIs (Exploring), RAG (Learning), AI Application Development, Machine Learning Fundamentals</dd>
+                  </div>
+                  <div class="doc-dl__row">
+                    <dt>Tools &amp; Platforms</dt>
+                    <dd>Git, GitHub, VS Code, IntelliJ IDEA, Postman, AWS (Learning), Oracle Cloud</dd>
+                  </div>
+                </dl>
+              </div>
+            </section>
+
+            <!-- Projects & Certifications -->
+            <section class="doc-card doc-section" data-category="projects">
+              <header class="doc-section__header">
+                <h3><i class="ri-award-line"></i> Featured Projects &amp; Certifications</h3>
+                <button class="doc-toggle no-print" type="button" aria-expanded="true" aria-label="Toggle Projects and Certifications"><i class="ri-arrow-up-s-line"></i></button>
+              </header>
+              <div class="doc-section__body">
+                <ul class="doc-list">
+                  <li><strong>01. Nexus Support (Mini Project):</strong> An emergency assistance platform designed to support communication and access to first-aid guidance during emergencies, including offline scenarios. <em>(Android · Mesh Communication · SOS Routing · Offline AI · Secure Storage)</em></li>
+                  <li><strong>02. AI-Recover (Hackathon Project):</strong> A digital evidence recovery dashboard exploring AI-assisted evidence classification and recovery insights. <em>(React · Express.js · Python FastAPI · PostgreSQL · AI)</em></li>
+                  <li><strong>03. DocDesk (Collaborative Project):</strong> A document-focused web application developed as part of a collaborative project. <em>(React · Backend APIs · Web Development)</em></li>
+                  <li><strong>Certification — Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate:</strong> Oracle · 2025 (Certified).</li>
+                </ul>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container container">
+        <a class="footer__logo" href="index.html">Kiran <span>M.S.</span></a>
+        <p class="footer__education">Computer Science Student &amp; Aspiring Software Developer</p>
+        <div class="footer__social">
+          <a href="https://github.com/Kiran-MS-web" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="ri-github-line"></i></a>
+          <a href="https://www.linkedin.com/in/kiranms880/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+          <a href="mailto:kiranms880@gmail.com" aria-label="Email"><i class="ri-mail-line"></i></a>
+        </div>
+        <p class="footer__copy">© <span id="copyright-year"></span> Kiran M.S. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <a class="scrollup" id="scroll-up" href="#" aria-label="Scroll to top"><i class="ri-arrow-up-line"></i></a>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="assets/js/pages.js"></script>
+  </body>
+</html>
